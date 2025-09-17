@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мелодрамма</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(120deg, #e8d6c3 0%, #bfc8e6 100%);
+      color: #7b3f00;
+      padding: 40px 0 0 0;
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.3rem;
+      margin-bottom: 40px;
+      letter-spacing: 2px;
+      text-shadow: 0 2px 12px #fff7;
+      font-weight: 700;
+      color: #a0522d;
+      text-transform: uppercase;
+    }
+    .drama-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      max-width: 900px;
+      margin: 0 auto 50px auto;
+      list-style: none;
+      padding: 0;
+    }
+    .drama-item {
+      background: linear-gradient(100deg, #fff 60%, #e8d6c3 100%);
+      padding: 24px 32px;
+      border-radius: 0;
+      box-shadow: 0 2px 12px #a0522d11;
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      border-bottom: 2px solid #a0522d;
+      transition: background 0.3s;
+    }
+    .drama-item:last-child {
+      border-bottom: none;
+    }
+    .drama-item img {
+      border-radius: 12px;
+      width: 160px;
+      height: 220px;
+      object-fit: cover;
+      box-shadow: 0 2px 8px #0001;
+      background: #fff;
+      flex-shrink: 0;
+      display: block;
+    }
+    .drama-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #a0522d;
+      letter-spacing: 1px;
+      text-shadow: 0 1px 4px #fff7;
+    }
+    .drama-details p {
+      margin: 4px 0;
+      font-size: 1rem;
+    }
+    .drama-details b {
+      color: #a0522d;
+    }
+    .drama-details a {
+      color: #a0522d;
+      text-decoration: none;
+    }
+    .drama-details a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 700px) {
+      .drama-item {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px;
+      }
+      .drama-item img {
+        width: 100%;
+        height: auto;
+        margin-bottom: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Мелодрамма</h1>
+  <ul class="drama-list">
+    <li class="drama-item">
+      <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/4303601/e5a5b497-bac2-4e71-85ae-5aba82741562/600x900" alt="Девушка XX века">
+      <div>
+        <div class="drama-title">Девушка XX века</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Романтика, Драма</p>
+          <p><b>Серия:</b> Фильм</p>
+          <p><b>Время:</b> 2 часа</p>
+          <p><b>Канал:</b> Netflix</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/kim-yu-dzhon">Ким Ю Чжон</a>,
+            <a href="https://doramy.club/akter/byeon-u-sok">Бён У Сок</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://doramy.club/wp-content/uploads/2021/05/majskaya-yunost.jpg" alt="Майская юность">
+      <div>
+        <div class="drama-title">Майская юность</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Романтика, Драма</p>
+          <p><b>Серия:</b> 12 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> KBS2</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/lee-do-hyon">Ли До Хён</a>,
+            <a href="https://doramy.club/akter/go-min-si">Го Мин Си</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://doramy.club/wp-content/uploads/2025/03/kogda-zhizn-prepodnosit-mandariny.jpg" alt="Когда жизнь дарит тебе мандарины">
+      <div>
+        <div class="drama-title">Когда жизнь дарит тебе мандарины</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Романтика, Мелодрамма</p>
+          <p><b>Серия:</b> 16 серий</p>
+          <p><b>Время:</b> 57 мин</p>
+          <p><b>Канал:</b> Mango TV</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/park-bo-gom">Пак Бо Гум</a>,
+            <a href="https://doramy.club/akter/iu">Айю</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://doramy.club/wp-content/uploads/2024/11/mister-plankton.jpg" alt="Мистер планктон">
+      <div>
+        <div class="drama-title">Мистер планктон</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Романтика, Комедия, Мелодрамма</p>
+          <p><b>Серия:</b> 10 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> Netflix</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/Woo-Do-Hvan">У До Хван</a>,
+            <a href="https://doramy.club/akter/lee-yu-mi">Ли Ю Ми</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://upload.wikimedia.org/wikipedia/ru/e/e6/%D0%9B%D1%83%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B2%D0%BB%D1%8E%D0%B1%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5_-_%D0%90%D0%BB%D1%8B%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B0_%D0%9A%D0%BE%D1%80%D1%91.jpg" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1323px; width: 158px; height: 238px; margin: 0px;" alt="Лунные влюблённые — Алые сердца: Корё — Википедия" jsname="kn3ccd">
+      <div>
+        <div class="drama-title">Алые сердца: Коре</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Романтика, История, Фэнтези</p>
+          <p><b>Серия:</b> 20 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> SBS</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/lee-jun-gi">Ли Джун Ки</a>,
+            <a href="https://doramy.club/akter/iu">АйЮ</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/0b509b54-aa75-425f-ae07-79e08cf09b43/600x900" alt="49 дней">
+      <div>
+        <div class="drama-title">49 дней</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Романтика, Мистика</p>
+          <p><b>Серия:</b> 20 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> SBS</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/nam-gyu-ri">Нам Гю Ри</a>,
+            <a href="https://doramy.club/akter/jo-hyon-jae">Чо Хён Чже</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsdriS1NS8WPt5YbGcJNSyQqz9lG2Cz_M1Iw&s" alt="Улыбка покинула твои глаза">
+      <div>
+        <div class="drama-title">Улыбка покинула твои глаза</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Романтика, Мистика, Драма</p>
+          <p><b>Серия:</b> 16 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> tvN</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/so-in-guk">Со Ин Гук</a>,
+            <a href="https://doramy.club/akter/chon-so-min">Чон Со Мин</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/4774061/8c8d8603-5540-4920-8ce5-273d997db86d/600x900" alt="Двадцать пять, двадцать один">
+      <div>
+        <div class="drama-title">Двадцать пять, двадцать один</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Романтика, Молодежь, Спорт</p>
+          <p><b>Серия:</b> 16 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> tvN</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/kim-tae-ri">Ким Тэ Ри</a>,
+            <a href="https://doramy.club/akter/nam-ju-hyuk">Нам Джу Хёк</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://upload.wikimedia.org/wikipedia/ru/b/b3/%D0%A3%D0%B1%D0%B5%D0%B9%D0%BC%D0%B5%D0%BD%D1%8F%D0%B8%D1%81%D1%86%D0%B5%D0%BB%D0%B8%D0%BC%D0%B5%D0%BD%D1%8F.jpg" alt="Убей меня, исцели меня">
+      <div>
+        <div class="drama-title">Убей меня, исцели меня</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Романтика, Мелодрама</p>
+          <p><b>Серия:</b> 20 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> MBC</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/chzhi-son">Чжи Сон</a>,
+            <a href="https://doramy.club/akter/hvan-chzhon-ym">Хван Чжон Ым</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/4774061/95ebfaca-a026-46b0-b6e2-b23ab41beefa/600x900" alt="Наше любимое лето">
+      <div>
+        <div class="drama-title">Наше любимое лето</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Романтика, Молодежь</p>
+          <p><b>Серия:</b> 16 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> SBS</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/choi-u-shik">Чхве У Шик</a>,
+            <a href="https://doramy.club/akter/kim-da-mi">Ким Да Ми</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://doramy.club/wp-content/uploads/2021/11/krasnyj-manzhet-rukava.jpg" alt="Красный манжет">
+      <div>
+        <div class="drama-title">Красный манжет</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Романтика, История</p>
+          <p><b>Серия:</b> 17 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> MBC</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/lee-jun-ho">Ли Джун Хо</a>,
+            <a href="https://doramy.club/akter/lee-se-yon">Ли Се Ён</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://doramy.club/wp-content/uploads/2021/05/na-puti-k-nebesam.jpg" alt="На пути к небесам">
+      <div>
+        <div class="drama-title">На пути к небесам</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Драма, Романтика</p>
+          <p><b>Серия:</b> 10 серий</p>
+          <p><b>Время:</b> 50 мин</p>
+          <p><b>Канал:</b> Netflix</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/lee-je-hoon">Ли Джэ Хун</a>,
+            <a href="https://doramy.club/akter/tan-chzhun-sang">Тан Чжун Сан</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/290a9a30-78ec-4663-b720-417ced6b7297/600x900" alt="Осенняя сказка">
+      <div>
+        <div class="drama-title">Осенняя сказка</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Романтика, Драма</p>
+          <p><b>Серия:</b> 16 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> KBS2</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/song-hye-kyo">Сон Хе Гё</a>,
+            <a href="https://doramy.club/akter/song-syn-hon">Сон Сын Хон</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://doramy.club/wp-content/uploads/2019/06/lestnica-v-nebesa.jpg" alt="Лестница в небеса">
+      <div>
+        <div class="drama-title">Лестница в небеса</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Мелодрама, Романтика</p>
+          <p><b>Серия:</b> 20 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> SBS</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/choi-ji-u">Чхве Джи У</a>,
+            <a href="https://doramy.club/akter/kwon-sang-u">Квон Сан У</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://doramy.club/wp-content/uploads/2017/11/etoj-zimoj-duet-veter.jpg" alt="Ветер дует">
+      <div>
+        <div class="drama-title">Ветер дует</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Драма, Романтика</p>
+          <p><b>Серия:</b> 16 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> JTBC</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/kam-u-son">Кам У Сон</a>,
+            <a href="https://doramy.club/akter/kim-ha-nyn">Ким Ха Ныль</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://doramy.club/wp-content/uploads/2021/10/podsnezhnik.jpg" alt="Подснежник">
+      <div>
+        <div class="drama-title">Подснежник</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Драма, Романтика</p>
+          <p><b>Серия:</b> 16 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> JTBC</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/chon-ha-in">Чон Хэ Ин</a>,
+            <a href="https://doramy.club/akter/kim-ji-su">Ким Джи Су</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://doramy.club/wp-content/uploads/2022/03/nash-blyuz.jpg" alt="Наш блюз">
+      <div>
+        <div class="drama-title">Наш блюз</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Драма, Романтика</p>
+          <p><b>Серия:</b> 20 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> tvN</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/lee-byun-hun">Ли Бён Хон</a>,
+            <a href="https://doramy.club/akter/shin-min-a">Шин Мин А</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/4303601/f3552d3c-adc5-4bae-a0b9-52a99c3bc25e/600x900" alt="Завтра">
+      <div>
+        <div class="drama-title">Завтра</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Драма, Фэнтези</p>
+          <p><b>Серия:</b> 16 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> MBC</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/kim-hi-son">Ким Хи Сон</a>,
+            <a href="https://doramy.club/akter/ro-un">Ро Ун</a>
+          </p>
+        </div>
+      </div>
+    </li>
+    <li class="drama-item">
+      <img src="https://filmix.my/uploads/frames/74484/f72052-prosti-ya-lyublyu-tebya-mianhada-saranghanda-im-sorry-i-love-you-serial-2004_original.jpg" alt="Прости, я люблю тебя">
+      <div>
+        <div class="drama-title">Прости, я люблю тебя</div>
+        <div class="drama-details">
+          <p><b>Жанр:</b> Мелодрама, Романтика</p>
+          <p><b>Серия:</b> 16 серий</p>
+          <p><b>Время:</b> 1 час</p>
+          <p><b>Канал:</b> KBS2</p>
+          <p><b>В ролях:</b>
+            <a href="https://doramy.club/akter/so-chi-sop">Со Чжи Соп</a>,
+            <a href="https://doramy.club/akter/im-su-dzhon">Им Су Джон</a>
+          </p>
+        </div>
+      </div>
+    </li>
+  </ul>
+</body>
+</html>
